@@ -1,0 +1,351 @@
+<!DOCTYPE html>
+<!-- ERROR 3.1.1: No s'especifica l'atribut lang al HTML -->
+<html>
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <!-- ERROR 2.2.2: Meta refresh automàtic sense control de l'usuari -->
+  <meta http-equiv="refresh" content="60" />
+  <title>BancParc — La guia definitiva de bancs de parc</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;700;900&family=Lora:ital,wght@0,400;0,600;1,400&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="style.css" />
+</head>
+
+<body>
+
+  <!-- ERROR 2.4.1: no hi ha "skip to content" link accessible -->
+
+  <!-- HEADER -->
+  <header>
+    <div class="logo-wrap">
+      <!-- ERROR 1.1.1: imatge sense atribut alt -->
+      <img class="logo-img"
+           src="img/logo.png  "
+           class="logo-img" />
+      <span class="logo-text">BancParc</span>
+    </div>
+
+    <!-- ERROR 4.1.1: atribut id duplicat en el DOM -->
+    <nav id="nav-principal" aria-label="Navegació principal">
+      <ul>
+        <!-- ERROR 2.4.3: tabindex positiu que altera l'ordre de focus -->
+        <li><a href="#com-funciona" tabindex="5">Com funciona</a></li>
+        <li><a href="#ranking"      tabindex="3">Rànquing</a></li>
+        <li><a href="#galeria"      tabindex="1">Galeria</a></li>
+        <li><a href="#preus"        tabindex="4">Preus</a></li>
+        <li><a href="#registre"     tabindex="2">Registre</a></li>
+        <li><a href="#contacte"     tabindex="6">Contacte</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <!-- Ticker de moviment automàtic sense control (ERROR 2.2.2) -->
+  <div class="ticker-wrap" aria-hidden="true">
+    <span class="ticker-inner">
+      🏆 Banc del Turó Park · #1 Vistes · &nbsp;&nbsp;&nbsp;
+      🌿 Ciutadella · #1 Comoditat · &nbsp;&nbsp;&nbsp;
+      ☀️ Parc de la Creueta · #1 Tranquil·litat · &nbsp;&nbsp;&nbsp;
+      🌸 Parc del Laberint · #1 Romanticisme · &nbsp;&nbsp;&nbsp;
+    </span>
+  </div>
+
+  <!-- HERO -->
+  <section class="hero" id="inici">
+    <div class="hero-bg"></div>
+    <div class="hero-content">
+      <!-- ERROR 2.3.1: element que parpelleja a alta freqüència -->
+      <div class="flash-badge">✦ Nova temporada 2026 ✦</div>
+
+      <!-- ERROR 2.4.6: encapçalament poc descriptiu / no jeràrquic -->
+      <h1>Troba el teu <span>banc perfecte</span></h1>
+      <p>
+        La primera plataforma en català per descobrir, puntuar i compartir
+        els millors bancs de parc de la teva ciutat. Perquè cada pausa mereix
+        el millor lloc.
+      </p>
+      <a href="#registre" class="btn-primary">Uneix-te gratis</a>
+    </div>
+  </section>
+
+  <!-- COM FUNCIONA -->
+  <!-- ERROR 4.1.1: id duplicat (ja existeix "nav-principal" a dalt i ara un altre id repetit) -->
+  <section id="com-funciona">
+    <div class="container">
+      <p class="section-label">El procés</p>
+      <h2 class="section-title">Com funciona BancParc</h2>
+      <p class="section-sub">
+        En tres passos senzills comences a gaudir de la comunitat de bancs de parc més
+        gran del país.
+      </p>
+
+      <div class="steps">
+        <div class="step-card">
+          <div class="step-num">01</div>
+          <h3>Explora el mapa</h3>
+          <p>Consulta el mapa interactiu amb centenars de bancs catalogats a tot Catalunya. Filtra per comoditat, vistes o tranquil·litat.</p>
+        </div>
+        <div class="step-card">
+          <div class="step-num">02</div>
+          <h3>Puntua i comenta</h3>
+          <p>Afegeix la teva valoració i foto. La comunitat ho agraeix i tu acumules punts per desbloquejar recompenses exclusives.</p>
+        </div>
+        <div class="step-card">
+          <div class="step-num">03</div>
+          <h3>Descobreix nous llocs</h3>
+
+          <!-- TEXT EN IDIOMA DIFERENT sense indicació lang (ERROR 3.1.2) -->
+          <p>
+            Find your perfect bench nearby. <em>Le banc idéal n'est jamais loin.</em>
+            Our algorithm suggests the best spots based on your preferences.
+          </p>
+        </div>
+        <div class="step-card">
+          <div class="step-num">04</div>
+          <h3>Guanya reconeixement</h3>
+          <p>Els millors exploradors apareixen al rànquing mensual i obtenen accés prioritari als nous bancs certificats BancParc Premium.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- RÀNQUING -->
+  <section id="ranking">
+    <div class="container">
+      <p class="section-label">Top selecció</p>
+      <h2 class="section-title">Rànquing de bancs destacats</h2>
+      <!-- ERROR 1.4.3: text amb contrast insuficient -->
+      <p class="section-sub">
+        Els bancs més ben valorats per la nostra comunitat aquest mes.
+      </p>
+
+      <div class="ranking-grid">
+        <!-- ERROR 1.1.1 addicional: imatge de la targeta sense alt descriptiu -->
+        <div class="bench-card">
+          <img src="img/banc_migdia.jpg" alt="foto" />
+          <div class="bench-info">
+            <p class="bench-rank">🥇 #1 · Vistes</p>
+            <h3>Banc del Migdia</h3>
+            <p>Parc del Turó de la Peira. Vistes panoràmiques de Barcelona al capvespre. Un lloc màgic per desconnectar.</p>
+            <div class="stars">★★★★★</div>
+          </div>
+        </div>
+
+        <div class="bench-card">
+          <img src="img/banc_enamorats.jpg" alt="foto" />
+          <div class="bench-info">
+            <p class="bench-rank">🥈 #2 · Comoditat</p>
+            <h3>Banc dels Enamorats</h3>
+            <p>Parc de la Ciutadella. Respatller ergonòmic i ombra permanent gràcies als plàtans centenaris del voltant.</p>
+            <div class="stars">★★★★☆</div>
+          </div>
+        </div>
+
+        <div class="bench-card">
+          <img src="img/banc_silenci.jpg" alt="foto" />
+          <div class="bench-info">
+            <p class="bench-rank">🥉 #3 · Tranquil·litat</p>
+            <h3>Racó del Silenci</h3>
+            <p>Parc del Laberint d'Horta. Apartat del trànsit, envoltat de vegetació. Perfecte per llegir o meditar.</p>
+            <div class="stars">★★★★★</div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- GALERIA -->
+  <section id="galeria">
+    <div class="container">
+      <p class="section-label">Galeria</p>
+      <h2 class="section-title">Moments al banc</h2>
+      <p class="section-sub">Instantànies enviades per la comunitat BancParc de tot el país.</p>
+
+      <!-- ERROR 1.1.1: imatges de galeria sense alt -->
+      <div class="gallery-grid">
+        <img src="img/mom_1.jpeg" />
+        <img src="img/mom_2.jpg" />
+        <img src="img/mom_3.avif" />
+        <img src="img/mom_4.jpg" />
+        <img src="img/mom_5.jpg" />
+      </div>
+    </div>
+  </section>
+
+  <!-- PREUS -->
+  <section id="preus">
+    <div class="container">
+      <p class="section-label">Tarifes</p>
+      <h2 class="section-title">Tria el teu pla</h2>
+      <p class="section-sub">Accedeix a la comunitat de forma gratuïta o millora l'experiència amb el pla Premium.</p>
+
+      <div class="price-grid">
+        <div class="price-card">
+          <p class="price-plan">Explorador</p>
+          <div class="price-amount">0€</div>
+          <p class="price-period">per sempre</p>
+          <ul class="price-features">
+            <li>Consulta el mapa de bancs</li>
+            <li>Puntua fins a 5 bancs/mes</li>
+            <li>Comentaris bàsics</li>
+            <li>Accés al rànquing públic</li>
+          </ul>
+          <a href="#registre" class="btn-plan">Comença gratis</a>
+        </div>
+
+        <div class="price-card featured">
+          <span class="price-badge">Més popular</span>
+          <p class="price-plan">Premium</p>
+          <div class="price-amount">4€</div>
+          <p class="price-period">al mes · cancel·la quan vulguis</p>
+          <ul class="price-features">
+            <li>Tot del pla Explorador</li>
+            <li>Puntuacions il·limitades</li>
+            <li>Afegeix fotos i rutes</li>
+            <li>Alertes de nous bancs</li>
+            <li>Insígnia Premium al perfil</li>
+          </ul>
+          <a href="#registre" class="btn-plan">Subscriu-te ara</a>
+        </div>
+
+        <div class="price-card">
+          <p class="price-plan">Comunitat</p>
+          <div class="price-amount">9€</div>
+          <p class="price-period">al mes per grup de fins a 5</p>
+          <ul class="price-features">
+            <li>Tot del pla Premium</li>
+            <li>Espai col·laboratiu de grup</li>
+            <li>Estadístiques avançades</li>
+            <li>Suport prioritari</li>
+          </ul>
+          <a href="#registre" class="btn-plan">Apunta el grup</a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- FORMULARI DE REGISTRE -->
+  <section id="registre">
+    <div class="container">
+      <p class="section-label">Apunta't</p>
+      <h2 class="section-title">Registra't a BancParc</h2>
+
+      <div class="form-wrap">
+        <!-- ERROR 1.3.1 + 3.3.2: camps sense <label>; només placeholder com a indicació -->
+        <!-- ERROR 3.2.2: el select canvia de context automàticament en fer focus (onchange) -->
+
+        <div class="form-row">
+          <div class="form-group">
+            <!-- Sense label -->
+            <input type="text" id="nom" placeholder="Nom" required />
+          </div>
+          <div class="form-group">
+            <input type="text" id="cognom" placeholder="Cognom" required />
+          </div>
+        </div>
+
+        <div class="form-group">
+          <!-- ERROR 4.1.1: id duplicat -->
+          <input type="email" id="nom" placeholder="Correu electrònic" required />
+          <!-- ERROR 3.3.1: missatge d'error genèric no associat al camp (no aria-describedby) -->
+          <span class="error-msg" id="error1">Error!</span>
+        </div>
+
+        <div class="form-group">
+          <input type="password" id="password" placeholder="Contrasenya" required />
+          <span class="error-msg" id="error1">Format incorrecte.</span>
+        </div>
+
+        <div class="form-group">
+          <!-- ERROR 3.2.2: onchange que redirigeix sense avís -->
+          <select id="pla" onchange="window.location.hash='#preus'">
+            <option value="">-- Selecciona un pla --</option>
+            <option value="explorador">Explorador (gratuït)</option>
+            <option value="premium">Premium (4€/mes)</option>
+            <option value="comunitat">Comunitat (9€/mes)</option>
+          </select>
+        </div>
+
+        <div class="form-group">
+          <textarea id="missatge" placeholder="Explica'ns per què t'interessa BancParc (opcional)"></textarea>
+        </div>
+
+        <!-- ERROR 2.4.3: tabindex incorrecte al botó d'enviament -->
+        <button class="form-submit" type="submit" tabindex="-1">Registra'm</button>
+      </div>
+    </div>
+  </section>
+
+  <!-- CONTACTE & MAPA -->
+  <section id="contacte">
+    <div class="container">
+      <p class="section-label">Troba'ns</p>
+      <h2 class="section-title">Contacte i ubicació</h2>
+
+      <div class="contact-layout">
+        <div class="map-placeholder">
+          <iframe
+            src="https://www.openstreetmap.org/export/embed.html?bbox=2.15,41.38,2.20,41.42&layer=mapnik"
+            title="Mapa de Barcelona"
+            loading="lazy">
+          </iframe>
+        </div>
+
+        <div class="contact-info">
+          <h3>Equip BancParc</h3>
+
+          <div class="contact-item">
+            <div class="contact-icon">📍</div>
+            <div class="contact-text">
+              <strong>Adreça</strong>
+              <span>Carrer del Parc, 14, 2n · 08001 Barcelona</span>
+            </div>
+          </div>
+
+          <div class="contact-item">
+            <div class="contact-icon">✉️</div>
+            <div class="contact-text">
+              <strong>Correu</strong>
+              <span>hola@bancparc.cat</span>
+            </div>
+          </div>
+
+          <div class="contact-item">
+            <div class="contact-icon">📞</div>
+            <div class="contact-text">
+              <strong>Telèfon</strong>
+              <span>+34 932 00 11 22</span>
+            </div>
+          </div>
+
+          <div class="contact-item">
+            <div class="contact-icon">🕐</div>
+            <div class="contact-text">
+              <strong>Horari d'atenció</strong>
+              <span>Dl–Dv · 9:00 – 18:00 h</span>
+            </div>
+          </div>
+
+          <!-- ERROR 1.4.3: text informatiu amb contrast molt baix -->
+          <!-- ERROR 1.4.4: mida de text fixa molt petita -->
+          <p class="fine-print">
+            BancParc és una iniciativa sense ànim de lucre. Les dades dels usuaris
+            es tracten d'acord amb el RGPD. Tots els drets reservats 2026.
+          </p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- FOOTER -->
+  <footer>
+    <p>© 2026 BancParc · Fet per Guillem Fonts ·
+      <a href="#inici">Torna a dalt</a>
+    </p>
+    <p class="fine-print">
+      This website uses cookies to improve your experience. By continuing you accept our terms.
+    </p>
+  </footer>
+
+</body>
+</html>
